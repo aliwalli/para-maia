@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f1e8dc">
+  <meta name="robots" content="noindex,nofollow">
+  
+  <title>Wherever you bloom · Para Maia</title>
+  
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Ilustraciones botánicas -->
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+
+      <linearGradient id="leaf-color" x2="1" y2="1">
+        <stop stop-color="#b9c7a0"/>
+        <stop offset="1" stop-color="#758966"/>
+      </linearGradient>
+
+      <linearGradient id="petal-color" x2=".7" y2="1">
+        <stop stop-color="#edd0d1"/>
+        <stop offset="1" stop-color="#bd8792"/>
+      </linearGradient>
+
+      <g id="wildflower">
+        <g fill="url(#petal-color)" stroke="#ba8993" stroke-width=".5">
+          <ellipse cy="-15" rx="9" ry="18"/>
+          <ellipse cy="-15" rx="9" ry="18" transform="rotate(60)"/>
+          <ellipse cy="-15" rx="9" ry="18" transform="rotate(120)"/>
+          <ellipse cy="-15" rx="9" ry="18" transform="rotate(180)"/>
+          <ellipse cy="-15" rx="9" ry="18" transform="rotate(240)"/>
+          <ellipse cy="-15" rx="9" ry="18" transform="rotate(300)"/>
+        </g>
+
+        <circle r="8" fill="#c5a465"/>
+
+        <g fill="#f0dba1">
+          <circle cx="-3" cy="-3" r="1.7"/>
+          <circle cx="3" cy="-2" r="1.5"/>
+          <circle cx="0" cy="4" r="2"/>
+        </g>
+      </g>
+
+      <symbol id="botanical" viewBox="0 0 230 340">
+
+        <g fill="none" stroke="#788964" stroke-width="2" stroke-linecap="round">
+          <path d="M115 329Q84 200 54 90"/>
+          <path d="M115 329Q121 186 116 41"/>
+          <path d="M115 329Q171 228 181 111"/>
+          <path d="M115 329Q69 275 29 237"/>
+          <path d="M115 329Q180 286 208 239"/>
+        </g>
+
+        <g fill="url(#leaf-color)" stroke="#80916e" stroke-width=".8">
+          <path d="M102 276Q57 268 50 236Q93 243 102 276Z"/>
+          <path d="M112 252Q151 215 169 224Q154 251 112 252Z"/>
+          <path d="M114 190Q78 166 77 144Q111 153 114 190Z"/>
+          <path d="M116 129Q149 100 167 110Q151 134 116 129Z"/>
+          <path d="M74 161Q42 154 35 127Q66 132 74 161Z"/>
+          <path d="M159 211Q193 179 213 191Q189 214 159 211Z"/>
+          <path d="M51 259Q18 252 10 224Q41 228 51 259Z"/>
+          <path d="M180 274Q200 251 224 256Q211 277 180 274Z"/>
+        </g>
+
+        <use href="#wildflower" transform="translate(54 88) rotate(-20) scale(.85)"/>
+        <use href="#wildflower" transform="translate(116 41) rotate(13) scale(1.05)"/>
+        <use href="#wildflower" transform="translate(181 110) rotate(25) scale(.67)"/>
+
+        <g fill="#d6c48e">
+          <circle cx="29" cy="237" r="5"/>
+          <circle cx="19" cy="227" r="3"/>
+          <circle cx="208" cy="239" r="4"/>
+          <circle cx="218" cy="228" r="3"/>
+        </g>
+
+      </symbol>
+    </defs>
+  </svg>
+
+  <main id="experience">
+
+    <section class="scene welcome" id="welcome">
+
+      <p class="handwritten eyebrow">Una pequeña carta</p>
+
+      <h1>
+        Antes de que <em>te vayas.</em>
+      </h1>
+
+      <div class="stationery">
+
+        <svg class="botanical left" aria-hidden="true">
+          <use href="#botanical"/>
+        </svg>
+
+        <div class="paper-under"></div>
+
+        <button
+          type="button"
+          class="envelope"
+          id="open-letter"
+          aria-label="Abrir el sobre para Maia"
+        >
+
+          <span class="envelope-back"></span>
+
+          <span class="insert">
+            <span>Querida Maia,</span>
+            <i></i>
+            <i></i>
+          </span>
+
+          <span class="envelope-front"></span>
+          <span class="flap"></span>
+
+          <span class="dedication">
+            <small>Para</small> Maia
+          </span>
+
+          <span class="seal">
+            <svg viewBox="0 0 40 40" aria-hidden="true">
+              <path
+                d="M19 33Q16 20 21 10M19 26Q7 18 9 15Q16 15 19 26M19 20Q27 10 31 14Q29 21 19 20M21 11Q10 6 17 3Q21 3 21 11Q23 0 29 4Q32 9 21 11"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.3"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+
+        </button>
+
+        <svg class="botanical right" aria-hidden="true">
+          <use href="#botanical"/>
+        </svg>
+
+      </div>
+
+      <p class="hint">✿ &nbsp; Toca el sobre para abrirlo</p>
+
+      <p class="handwritten sender">
+        De Yohali, para ti.
+      </p>
+
+    </section>
+
+    <section class="scene letter-scene" id="letter" hidden>
+
+      <article class="letter-paper">
+
+        <svg class="letter-decoration" aria-hidden="true">
+          <use href="#botanical"/>
+        </svg>
+
+        <p class="destination">Pamplona, España</p>
+
+        <h2 id="letter-title" tabindex="-1">
+          Querida Maia,
+        </h2>
+        <div class="letter-text">
+
+          <p>
+            Antes de que te vayas, quiero aprovechar para decirte 
+            lo mucho que te aprecio.
+          </p>
+
+          <p>
+            Me da muchísima alegría haber coincidido contigo en la uni. 
+            A lo mejor nunca te lo he dicho, pero te tengo mucho cariño y 
+            me pareces una persona súper linda, noble y de un corazón muy bonito.
+          </p>
+
+          <p>
+            Me emociona mucho saber que estás por comenzar esta
+            nueva aventura en Pamplona. Espero que disfrutes muchísimo 
+            esta experiencia, que conozcas a personas increíbles, viajes
+            mucho y nunca te quedes con ganas de nada
+          </p>
+
+          <p>
+            Espero que te la pases increíble, que te rías muchísimo y que
+            hagas recuerdos que te acompañen toda la vida.
+            Deseo que este intercambio te permita aprender, crecer,
+            descubrir nuevas cosas de ti misma y, sobre todo,
+            que seas muy feliz.
+          </p>
+
+          <p>
+            Espero que regreses con muchísimas historias que contar.
+            Te deseo de corazón todo lo mejor en esta etapa.
+            Disfruta cada momento, cuídate mucho y nunca dejes de ser tú.
+            Te deseo todo lo bonito del mundo, Maia.
+          </p>
+
+        </div>
+
+        <p class="signature handwritten">
+          Con mucho cariño,<br>
+          <span>Yohali.</span>
+        </p>
+
+        <div class="letter-bottom">
+
+          <button type="button" class="primary" id="to-garden">
+            Una última cosa… ✿
+          </button>
+
+        </div>
+
+      </article>
+
+    </section>
+
+
+    <!-- TERCERA PANTALLA: EL JARDÍN -->
+
+    <section
+      class="scene garden"
+      id="garden"
+      aria-labelledby="garden-title"
+      hidden
+    >
+
+      <div class="garden-card" id="garden-card">
+
+        <div id="garden-heading">
+
+          <p class="handwritten eyebrow">Un último deseo</p>
+
+          <h2 id="garden-title" tabindex="-1">
+            Todo comienza<br>
+            con algo <em>pequeño.</em>
+          </h2>
+
+        </div>
+
+        <button
+          type="button"
+          id="plant"
+          class="plant"
+          aria-label="Plantar la semilla"
+        >
+
+          <svg viewBox="0 0 340 330" class="plant-art" aria-hidden="true">
+
+            <!-- Tierra -->
+
+            <ellipse cx="170" cy="306" rx="64" ry="6"
+              fill="#ab987c" opacity=".16"/>
+
+            <path d="M106 305Q170 298 234 305"
+              fill="none" stroke="#b4a68a" stroke-width="1.3"/>
+
+
+            <!-- Semilla -->
+
+            <path class="seed"
+              d="M162 305Q152 289 168 282Q183 284 179 295Q176 304 162 305Z"
+              fill="#b18b68" stroke="#94734f"/>
+
+
+            <!-- Tallo -->
+
+            <path class="stem" pathLength="1"
+              d="M170 305C176 263 151 244 164 199S188 138 175 86"
+              stroke="#748963" stroke-width="3"
+              stroke-linecap="round" fill="none"/>
+
+
+            <!-- Hojas -->
+
+            <g class="leaf one">
+              <path d="M166 263Q125 258 110 224Q149 222 166 263Z"
+                fill="url(#leaf-color)" stroke="#81916e"/>
+              <path d="M166 263Q140 241 115 231"
+                fill="none" stroke="#788964" stroke-width=".8"/>
+            </g>
+
+            <g class="leaf two">
+              <path d="M160 225Q171 185 211 177Q202 215 160 225Z"
+                fill="url(#leaf-color)" stroke="#81916e"/>
+              <path d="M160 225Q189 202 206 182"
+                fill="none" stroke="#788964" stroke-width=".8"/>
+            </g>
+
+            <g class="leaf three">
+              <path d="M174 176Q130 167 118 141Q155 140 174 176Z"
+                fill="url(#leaf-color)" stroke="#81916e"/>
+              <path d="M174 176Q145 158 124 146"
+                fill="none" stroke="#788964" stroke-width=".8"/>
+            </g>
+
+
+            <!-- Botón floral -->
+
+            <path class="bud"
+              d="M175 90Q150 72 160 58Q177 50 188 63Q195 78 175 90Z"
+              fill="#cd96a0"/>
+
+
+            <!-- Flor -->
+
+            <g transform="translate(175 86)">
+
+              <g class="flower"
+                fill="url(#petal-color)"
+                stroke="#b88692"
+                stroke-width=".7">
+
+                <g transform="rotate(0)">
+                  <ellipse class="petal" style="--i:0" cy="-28" rx="14" ry="30"/>
+                </g>
+
+                <g transform="rotate(45)">
+                  <ellipse class="petal" style="--i:1" cy="-28" rx="14" ry="30"/>
+                </g>
+
+                <g transform="rotate(90)">
+                  <ellipse class="petal" style="--i:2" cy="-28" rx="14" ry="30"/>
+                </g>
+
+                <g transform="rotate(135)">
+                  <ellipse class="petal" style="--i:3" cy="-28" rx="14" ry="30"/>
+                </g>
+
+                <g transform="rotate(180)">
+                  <ellipse class="petal" style="--i:4" cy="-28" rx="14" ry="30"/>
+                </g>
+
+                <g transform="rotate(225)">
+                  <ellipse class="petal" style="--i:5" cy="-28" rx="14" ry="30"/>
+                </g>
+
+                <g transform="rotate(270)">
+                  <ellipse class="petal" style="--i:6" cy="-28" rx="14" ry="30"/>
+                </g>
+
+                <g transform="rotate(315)">
+                  <ellipse class="petal" style="--i:7" cy="-28" rx="14" ry="30"/>
+                </g>
+
+              </g>
+
+              <g class="flower-center">
+
+                <circle r="15" fill="#d3b36d" stroke="#b49753"/>
+
+                <g fill="#94733d">
+                  <circle cx="-5" cy="-5" r="2"/>
+                  <circle cx="3" cy="-7" r="2"/>
+                  <circle cx="7" cy="2" r="2"/>
+                  <circle cx="2" cy="8" r="2"/>
+                  <circle cx="-7" cy="4" r="2"/>
+                  <circle r="2"/>
+                </g>
+
+              </g>
+
+            </g>
+
+
+            <!-- Destellos decorativos -->
+
+            <g class="sparkles"
+              fill="none"
+              stroke="#b7a471"
+              stroke-linecap="round">
+
+              <path d="M93 105v12m-6-6h12M244 155v10m-5-5h10M135 37v8m-4-4h8"/>
+              <circle cx="248" cy="74" r="2"/>
+
+            </g>
+
+          </svg>
+
+          <span id="plant-hint">
+            Toca la semilla para plantarla
+          </span>
+
+          <span id="particles" aria-hidden="true"></span>
+
+        </button>
+
+        <p
+          class="handwritten"
+          id="growth-status"
+          aria-live="polite"
+        ></p>
+
+
+        <!-- MENSAJE FINAL -->
+
+        <div class="final-message" id="final-message" hidden>
+
+          <h2 id="final-title" tabindex="-1">
+            Que florezcas en cada lugar al que
+            <em>la vida te lleve.</em>
+          </h2>
+
+          <p class="handwritten farewell">
+            Buen viaje, Maia.
+          </p>
+
+          <div class="final-actions">
+
+            <button type="button" id="read-again">
+              Volver a leer la carta
+            </button>
+
+            <button type="button" id="restart">
+              Empezar de nuevo
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+</body>
+</html>
